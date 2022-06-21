@@ -1,7 +1,3 @@
-# Welcome to the pr-st-cli wiki!
-
-## Installation
-
 ```bash
 pip install -U pr-st-cli
 ```
